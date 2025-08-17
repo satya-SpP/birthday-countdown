@@ -1,0 +1,10 @@
+* {
+    	font-size:40px;
+	background-color: #FA8128;
+    	text-align: center;
+	font-family: "Times New Roman", serif;
+}
+#submit:hover{
+		background-color:#C35214;
+		color:white;
+	}
